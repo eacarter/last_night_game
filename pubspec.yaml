@@ -1,0 +1,36 @@
+name: last_night_game
+description: Last Night — A Metro City JRPG Narrative Game
+version: 1.0.0+1
+
+environment:
+  sdk: ">=3.0.0 <4.0.0"
+
+dependencies:
+  flutter:
+    sdk: flutter
+  # AdMob integration (uncomment when ready):
+  # google_mobile_ads: ^4.0.0
+  #
+  # Optional: for richer audio (SFX & music)
+  # audioplayers: ^6.0.0
+  #
+  # Optional: for save state persistence
+  # shared_preferences: ^2.0.0
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^3.0.0
+
+flutter:
+  uses-material-design: true
+  # Custom fonts can be added here:
+  # fonts:
+  #   - family: PixelFont
+  #     fonts:
+  #       - asset: assets/fonts/pixel.ttf
+  #
+  # Assets:
+  # assets:
+  #   - assets/images/
+  #   - assets/audio/
